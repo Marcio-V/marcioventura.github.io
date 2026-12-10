@@ -1,160 +1,160 @@
 {
-  "refdate": "2026-12-07",
+  "refdate": "2026-12-08",
   "fonte": "Tesouro Direto — prefixados (LTN/NTN-F), via Tesouro Transparente",
-  "atualizado_em": "2026-12-09",
+  "atualizado_em": "2026-12-10",
   "curvas": {
     "hoje": {
-      "refdate": "07/12/2026",
+      "refdate": "08/12/2026",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 13.6391
+          "taxa": 13.693
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 13.7192
+          "taxa": 13.8231
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 13.9347
+          "taxa": 14.1013
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 14.062
+          "taxa": 14.2281
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 14.4598
+          "taxa": 14.6015
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 14.5626
+          "taxa": 14.688
         },
         {
           "tenor": 10,
           "label": "10A",
-          "taxa": 14.571
+          "taxa": 14.6813
         }
       ]
     },
     "semana": {
-      "refdate": "02/12/2026",
+      "refdate": "03/12/2026",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 13.5491
+          "taxa": 13.58
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 13.5241
+          "taxa": 13.58
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 13.6392
+          "taxa": 13.7363
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 13.7409
+          "taxa": 13.837
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 14.107
+          "taxa": 14.1698
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 14.2267
+          "taxa": 14.2722
         },
         {
           "tenor": 10,
           "label": "10A",
-          "taxa": 14.2413
+          "taxa": 14.2716
         }
       ]
     },
     "mes": {
-      "refdate": "09/11/2026",
+      "refdate": "10/11/2026",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 13.8266
+          "taxa": 13.7718
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 14.1318
+          "taxa": 14.0119
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 14.6384
+          "taxa": 14.5168
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 14.7766
+          "taxa": 14.6914
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 15.067
+          "taxa": 15.0458
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 15.13
+          "taxa": 15.1243
         },
         {
           "tenor": 10,
           "label": "10A",
-          "taxa": 15.0095
+          "taxa": 15.0186
         }
       ]
     },
     "ano": {
-      "refdate": "09/12/2025",
+      "refdate": "10/12/2025",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 14.3683
+          "taxa": 14.3399
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 13.7829
+          "taxa": 13.7145
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 13.2251
+          "taxa": 13.1059
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 13.2836
+          "taxa": 13.1827
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 13.5338
+          "taxa": 13.4923
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 13.7168
+          "taxa": 13.687
         },
         {
           "tenor": 10,
