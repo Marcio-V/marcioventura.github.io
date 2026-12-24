@@ -1,125 +1,125 @@
 {
-  "refdate": "2026-12-21",
+  "refdate": "2026-12-22",
   "fonte": "Tesouro Direto — prefixados (LTN/NTN-F), via Tesouro Transparente",
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-24",
   "curvas": {
     "hoje": {
-      "refdate": "21/12/2026",
+      "refdate": "22/12/2026",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 13.613
+          "taxa": 13.6127
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 13.5629
+          "taxa": 13.5627
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 13.5891
+          "taxa": 13.5503
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 13.6587
+          "taxa": 13.6098
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 13.9759
+          "taxa": 13.906
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 14.0791
+          "taxa": 14.0089
         },
         {
           "tenor": 10,
           "label": "10A",
-          "taxa": 14.1002
+          "taxa": 14.0204
         }
       ]
     },
     "semana": {
-      "refdate": "16/12/2026",
+      "refdate": "17/12/2026",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 13.608
+          "taxa": 13.6087
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 13.573
+          "taxa": 13.5636
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 13.7037
+          "taxa": 13.6558
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 13.795
+          "taxa": 13.7312
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 14.164
+          "taxa": 14.0839
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 14.2982
+          "taxa": 14.2083
         },
         {
           "tenor": 10,
           "label": "10A",
-          "taxa": 14.3205
+          "taxa": 14.25
         }
       ]
     },
     "mes": {
-      "refdate": "23/11/2026",
+      "refdate": "24/11/2026",
       "pts": [
         {
           "tenor": 0.5,
           "label": "6M",
-          "taxa": 14.0925
+          "taxa": 13.9864
         },
         {
           "tenor": 1,
           "label": "1A",
-          "taxa": 14.6679
+          "taxa": 14.4617
         },
         {
           "tenor": 2,
           "label": "2A",
-          "taxa": 15.3074
+          "taxa": 15.0432
         },
         {
           "tenor": 3,
           "label": "3A",
-          "taxa": 15.4073
+          "taxa": 15.1667
         },
         {
           "tenor": 5,
           "label": "5A",
-          "taxa": 15.6336
+          "taxa": 15.4128
         },
         {
           "tenor": 7,
           "label": "7A",
-          "taxa": 15.6422
+          "taxa": 15.441
         },
         {
           "tenor": 10,
           "label": "10A",
-          "taxa": 15.5254
+          "taxa": 15.3353
         }
       ]
     },
